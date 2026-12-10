@@ -17,7 +17,14 @@ on their monthly income.
 -   Check loan eligibility.
 -   Validate user inputs.
 -   Handle invalid inputs using exception handling.
+-
 
+## project mentor
+- Mentored by: Mr.Satyaprakash Sethy
+- Github: @SATYAPRAKASHSETHY
+- Role: Python mentor/Technical guide
+
+   
 ## 🛠️ Technologies Used
 
 -   Python 3
