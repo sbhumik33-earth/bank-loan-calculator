@@ -18,6 +18,11 @@ on their monthly income.
 -   Validate user inputs.
 -   Handle invalid inputs using exception handling.
 
+## Project mentor
+
+-   Mentored by : Mr.Satyaprakash Sethy
+-   Github : @SATYAPRAKASHSETHY https://github.com/SATYAPRAKASHSETHY
+-   Role : Python Mentor/ Technical guide
 ## 🛠️ Technologies Used
 
 -   Python 3
